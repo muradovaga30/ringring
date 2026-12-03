@@ -1,0 +1,20 @@
+{
+  "name": "Ringalo – Müasir Bulud Zəng Tətbiqi",
+  "short_name": "Ringalo",
+  "description": "WebRTC əsaslı zəng və ünsiyyət tətbiqi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "az",
+  "background_color": "#0b172e",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./assets/ringalo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
